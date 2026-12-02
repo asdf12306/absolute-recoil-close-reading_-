@@ -1,0 +1,26 @@
+# 忽略根目录原书源文件
+/*.epub
+
+# 忽略中间编译、抽取与早期草稿目录
+build/
+drafts/
+extracted/
+
+# 忽略 src/ 下早期分节碎片子目录，仅保留 12 个终版单元与术语表
+src/intro/
+src/ch01/
+src/ch02/
+src/ch03/
+
+# output/ 仅保留全本合集三格式成品
+output/*
+!output/绝对反冲_精读讲解版_全本合集.pdf
+!output/绝对反冲_精读讲解版_全本合集.epub
+!output/绝对反冲_精读讲解版_全本合集.html
+
+# Python 与系统临时文件
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
